@@ -88,6 +88,24 @@
                                 </select>
                             </div>
 
+                            <!-- FITUR BARU: DYNAMIC INPUT DENGAN TOMBOL TAMBAHAN -->
+                             <div class="form-group">
+                                <label>Link Website Acuan / Referensi Desain Anda:</label>
+                                <p style="font-size: 0.85rem;color: #666; margin-bottom: 8px;">
+                                    Punya contoh website yang Anda sukai? Klik tombol tambah jika memiliki lebih dari 1 tautan acuan.
+                                </p>
+                                
+                                <!-- Wadah penampung elemen inputan yang ditambahkan JS -->
+                                 <div id="wadah-referensi">
+                                    <div class="dynamic-input-row" id="referensi-row-1">
+                                        <Input type="url" name="referensi_link[]"
+                                            placeholder="[Link bermasalah akan dihapus]" class="input-dynamic">
+                                    </div>
+                                 </div>
+
+                                 <!-- Tombol Pemicu JavaScript tambahinputLink() -->
+                                  <button type="button" class="btn-tambah" onclick="tambahInputLink()">+ Tambah Link Acuan Lain</button>
+
                             <div class="form-group">
                                 <label>Layanan Tambahan (Add-Ons) :</label>
                                 <div class="checkbox-group">
@@ -124,12 +142,11 @@
                         <button type="reset" class="btn-secondary">Bersihkan Formulir</button>
                     </form>
                 </div>
-
-                <!-- Bagian Informasi Alamat & Peta Studio -->
-                <section>
+            <div class="contact-info-card">   
+                <aside>
                     <hr>
                     <h3>Kantor & Studio Operational</h3>
-                    <p><b>Poliban DigiCraft Studio Banjarmasin</b><br>
+                    <p><b>🦖Poliban DigiCraft Studio Banjarmasin</b><br>
                         Gedung Laboratorium Bisnis Digital, Kampus Politeknik Negeri Banjarmasin<br>
                         Jl. Brigjen H. Hasan Basry, Kayu Tangi, Banjarmasin, Kalimantan Selatan<br>
                         Email : <i>info@digicraftstudio.ac.id</i> | WhatsApp : <i>0812-5555-8888</i></p>
@@ -139,15 +156,17 @@
                         src="https://maps.google.com/maps?q=Politeknik%20Negeri%20Banjarmasin&t=&z=15&ie=UTF8&iwloc=&output=embed"
                         width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
                         referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                </section>
+                    </aside>
             </div>
         </section>
+        
     </main>
 
     <footer>
         <hr>
         <p align="center">&copy; 2024 Poliban DigiCraft Studio - Hak Cipta Dilindungi Undang-undang.</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 
 </html>
